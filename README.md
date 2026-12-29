@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Pratik-pro-code/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0054-spiral-matrix](https://github.com/Pratik-pro-code/LeetCode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Pratik-pro-code/LeetCode/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/Pratik-pro-code/LeetCode/tree/master/0073-set-matrix-zeroes) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Pratik-pro-code/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0649-dota2-senate](https://github.com/Pratik-pro-code/LeetCode/tree/master/0649-dota2-senate) |
 ## Greedy
 |  |
@@ -52,4 +54,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Pratik-pro-code/LeetCode/tree/master/0055-jump-game) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Pratik-pro-code/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
